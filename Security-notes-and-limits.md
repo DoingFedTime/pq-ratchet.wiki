@@ -2,7 +2,7 @@
 
 ## Status
 
-pq-ratchet has not been independently audited. The `ml-kem` crate it depends on has not been either. The tests are the project's own: unit, integration, property-based, an adversarial suite (replay, skipped-key exhaustion, cross-epoch reordering, session isolation), fuzz targets for header decoding and state loading, and Miri in CI. None of that replaces a review. Do not deploy it for real traffic without one.
+pq-ratchet has not been independently audited. The `ml-kem` crate it depends on has not been either. The tests are the maintainer's own and are not published: unit, integration, property-based, an adversarial suite (replay, skipped-key exhaustion, cross-epoch reordering, session isolation), fuzz targets for header decoding and state loading, and Miri. None of that replaces a review. Do not deploy it for real traffic without one.
 
 There is no formal proof of the construction. The design aims at forward secrecy, break-in recovery and hybrid security, but those are design goals backed by tests, not verified results.
 

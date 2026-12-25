@@ -36,5 +36,3 @@ No. It uses `std::collections::HashMap` and `std::fmt`. It does forbid `unsafe` 
 **Why GPL-3.0?**
 That is the license the author chose. If you cannot accept it, this crate is not for you.
 
-**How do I run the tests, benchmarks and fuzzers?**
-See [Installation](Installation).

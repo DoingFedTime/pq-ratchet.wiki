@@ -10,7 +10,7 @@ The crate is not independently audited. Read [Security notes and limits](Securit
 
 | Page | What is in it |
 |---|---|
-| [Installation](Installation) | Adding the crate, features, minimum Rust version, running the tests |
+| [Installation](Installation) | Adding the crate, features, minimum Rust version |
 | [Usage](Usage) | A full two-party exchange, header handling, saving and restoring sessions |
 | [How it works](How-it-works) | The key schedule, epochs, header layout, skipped-key cache |
 | [Security notes and limits](Security-notes-and-limits) | What the crate does and does not protect, known limits |
